@@ -68,7 +68,7 @@ Multi-Node Edge Networks, ***IEEE Network***, 2026, 40(3): 26-33. ***<span class
 1. <small>**Jiandian Zeng**, Jiantao Zhou, Tianyi Liu, Robust Multimodal Sentiment Analysis via Tag Encoding of Uncertain Missing Modalities, ***IEEE Transactions on Multimedia (TMM)***,2022(25): 6301-6314. ***<span class="text-blue">(CCF A)</span>***</small>
 1. <small>**Jiandian Zeng**, Tianyi Liu, Weijia Jia, Jiantao Zhou, Relation Construction for Aspect-Level Sentiment Classification, ***Information Sciences***, 2022(586): 209-223. ***<span class="text-blue">(CCF B)</span>***</small>
 1. <small>**Jiandian Zeng**, Tianyi Liu, Weijia Jia, Jiantao Zhou, Fine-Grained Question-Answer Sentiment Classification with Hierarchical Graph Attention Network, ***Neurocomputing***, 2021(457): 214-224 ***<span class="text-blue">(JCR Q1)</span>*** </small>
-1. <small>**曾建电**, 邹文成, 王田, 大模型浪潮下高校编程教育的风险、反思与改革, ***中国教育信息化***, Accepted, 2026</small>
+1. <small>**曾建电**, 邹文成, 王田, 过度依赖大模型：高校编程教育的风险反思与改革路径, ***中国教育信息化***, 2026, 32(10):88-96. </small>
 1. <small>**曾建电**, 邹文成, 王田, 基于大模型数据增强的课堂行为分析, ***教育学刊***, 2025.05</small>
 1. <small>**曾建电**, 王田, 贾维嘉, 彭绍亮, 王国军, 传感云研究综述, ***计算机研究与发展***, 2017, 54(5): 925-939. ***<span class="text-blue">(T1, F5000)</span>***</small>
 {: .small-ol .noindent}
