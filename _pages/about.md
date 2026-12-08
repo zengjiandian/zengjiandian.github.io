@@ -75,7 +75,8 @@ Multi-Node Edge Networks, ***IEEE Network***, 2026, 40(3): 26-33. ***<span class
 
 Conference Papers (Selected):
 ---
-1. <small>Guo Li, **Jiandian Zeng\***, Yang Li, Zihao Peng, Ke Chen, Tian Wang, MemoVAD: Resource-Efficient Video Anomaly Detection via Dynamic Semantic Memory in Edge Computing Scenarios, ***The 35th International Joint Conference on Artificial Intelligence (IJCAI)***, accepted, 2026 ***<span class="text-blue">(CCF B)</span>***</small>
+1. <small>Guo Li, **Jiandian Zeng\***, Jianxiong Guo Zihao Peng, Ke Chen, Tian Wang, Retraining-Free Continual Video Anomaly Detection for Edge Systems, ***Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)***, accepted, 2026.11 ***<span class="text-blue">(CCF A)</span>***</small>
+1. <small>Guo Li, **Jiandian Zeng\***, Yang Li, Zihao Peng, Ke Chen, Tian Wang, MemoVAD: Resource-Efficient Video Anomaly Detection via Dynamic Semantic Memory in Edge Computing Scenarios, ***The 35th International Joint Conference on Artificial Intelligence (IJCAI)***, 2026(602): 5549-5557 ***<span class="text-blue">(CCF B)</span>***</small>
 1. <small>Zihao Peng, Nan Zou, **Jiandian Zeng**, Guo Li, Ke Chen, Boyuan Li, Tian Wang, HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning, ***The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 (CVPR)***, 2026, 31746-31757. ***<span class="text-blue">(CCF A)</span>***</small>
 1. <small>Ke Chen†, **Jiandian Zeng†**, Zihao Peng, Guo Li, Guangxue Zhang, Tian Wang, Matrix as Plan: Structured Logical Reasoning with Feedback-Driven Replanning, ***The Web Conference 2026 (WWW)***, 2026, 3686-3697. ***<span class="text-blue">(CCF A)</span>***</small>
 1. <small>Changfu Xu, Jianxiong Guo, **Jiandian Zeng**, Yupeng Li, Jiannong Cao, Tian Wang, Incorporating Startup Delay into Collaborative Edge Computing for Superior Task Efficiency
