@@ -22,8 +22,8 @@ redirect_from:
 
 Research Interests:
 ---
-<small>LLM and SLM, Affective Computing</small> <br> 
-<small>Edge Intelligence, Multimodal Learning</small>
+<small>LLM and SLM, Edge Intelligence</small> <br> 
+<small>Multimodal Learning, Affective Computing</small>
 
 Experiences:
 ---
