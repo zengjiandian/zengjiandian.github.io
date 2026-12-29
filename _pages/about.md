@@ -50,7 +50,7 @@ Projects:
 
 Journal Papers (Selected):
 ---
-1. <small>Ke Chen, **Jiandian Zeng\***, Entao Luo, Zihao Chen, Guo Li, Jianxiong Guo, Tian Wang, CEDDet: A Cloud–Edge Collaborative System for Real-Time Driver Distraction Detection in Low-Resource Scenarios, ***IEEE Transactions on Mobile Computing (TMC)***, 2026.12 ***<span class="text-blue">(CCF A)</span>***</small>
+1. <small>Ke Chen, **Jiandian Zeng\***, Entao Luo, Zihao Chen, Guo Li, Jianxiong Guo, Tian Wang, CEDDet: A Cloud–Edge Collaborative System for Real-Time Driver Distraction Detection in Low-Resource Scenarios, ***IEEE Transactions on Mobile Computing (TMC)***, accepted, 2026.12 ***<span class="text-blue">(CCF A)</span>***</small>
 1. <small>Jun Liu, Jiantao Zhou, **Jiandian Zeng**, Jinyu Tian, Isao Echizen, DifAttack++: Query-Efficient Black-Box Adversarial Attack via Hierarchical Disentangled Feature Space in Cross–Domain, ***IEEE Transactions on Dependable and Secure Computing (TDSC)***, 2026.08 ***<span class="text-blue">(CCF A)</span>***</small>
 1. <small>Huaijin Liu, Jixiang Du, Hongbo Zhang, Guoguang Hua, **Jiandian Zeng\***, A 4D radar and LiDAR fusion framework for weather-robust 3D object detection, ***Neural Networks***, 2026.07 ***<span class="text-blue">(CCF B)</span>***</small>
 1. <small>Yang Li, Chen Chen, Li Feng, **Jiandian Zeng\***, Tian Wang, Yuan Wu, Lyapunov-guided Latency Optimization in Semantic Communication Empowered Edge Networks, ***IEEE Transactions on Mobile Computing (TMC)***, 2026.06 ***<span class="text-blue">(CCF A)</span>***</small>
